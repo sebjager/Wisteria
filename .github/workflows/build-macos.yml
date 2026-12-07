@@ -62,7 +62,7 @@ jobs:
 
       - name: Setup build from compatibility pin
         if: hashFiles('.github/actions/setup-build/action.yml') == ''
-        uses: Djihads80/Eglantine/.github/actions/setup-build@583b125d5a2a330bc3e04fed213b908db5f6a8f2
+        uses: Djihads80/Eglantine/.github/actions/setup-build@7c288d1f37f712e20318c92846d9c45fdd5a944d
         with:
           platform: ${{ env.PLATFORM }}
           sha: ${{ inputs.sha }}
